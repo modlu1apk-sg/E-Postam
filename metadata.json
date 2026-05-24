@@ -1,0 +1,6 @@
+{
+  "name": "E Postam",
+  "description": "Google ve diğer sağlayıcılar için gelişmiş Türk e-posta istemcisi ve Serhat Güner (SG) iletişim sayfası.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
